@@ -1,0 +1,16 @@
+Expense and Reimbursement Policy
+
+Business expenses are reimbursed when they are reasonable, necessary, and supported
+by an itemized receipt. Claims must be submitted within 30 days of the expense date;
+claims older than 60 days will not be reimbursed.
+
+Meal expenses during business travel are capped at 60 USD per day. Alcohol is not
+reimbursable. Economy class is the standard for all flights under 6 hours; premium
+economy requires director approval.
+
+Home-office equipment up to 300 USD per year may be claimed with manager approval.
+Software subscriptions must be requested through IT and are not reimbursable as a
+personal expense.
+
+Reimbursements are paid with the next payroll cycle after approval. Questions about a
+claim should go to finance@company.example.

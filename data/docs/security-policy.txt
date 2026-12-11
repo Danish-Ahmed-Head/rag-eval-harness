@@ -1,0 +1,18 @@
+Information Security Policy
+
+All company laptops must use full-disk encryption and an auto-lock screen timeout
+of no more than 5 minutes. Passwords must be at least 12 characters and are rotated
+every 90 days. Multi-factor authentication is mandatory for email, the VPN, and any
+system holding customer data.
+
+Customer data classified as sensitive must never be copied to personal devices or
+personal cloud storage. Sharing sensitive data outside the company requires written
+approval from the data owner and must use an approved encrypted channel.
+
+Report a suspected security incident to security@company.example within one hour of
+discovery. Do not attempt to investigate or remediate a breach yourself before
+reporting it.
+
+Access to production systems follows least privilege: access is granted per role,
+reviewed quarterly, and revoked within 24 hours of an employee changing roles or
+leaving.

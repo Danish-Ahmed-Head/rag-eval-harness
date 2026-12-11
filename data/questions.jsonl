@@ -1,0 +1,40 @@
+{"id": "a01", "kind": "answerable", "question": "How many days of paid annual leave do employees get per year?", "facts": ["20 days"], "source": "leave-policy.txt", "tag": "keyword"}
+{"id": "a02", "kind": "answerable", "question": "How fast does annual leave accrue each month?", "facts": ["1.67 days"], "source": "leave-policy.txt", "tag": "keyword"}
+{"id": "a03", "kind": "answerable", "question": "How many unused leave days can be carried over?", "facts": ["up to 5 days"], "source": "leave-policy.txt", "tag": "keyword"}
+{"id": "a04", "kind": "answerable", "question": "When is carried-over leave above the limit lost?", "facts": ["forfeited on december 31"], "source": "leave-policy.txt", "tag": "keyword"}
+{"id": "a05", "kind": "answerable", "question": "How many paid sick days are granted?", "facts": ["10 paid days"], "source": "leave-policy.txt", "tag": "keyword"}
+{"id": "a06", "kind": "answerable", "question": "Do sick days carry over?", "facts": ["does not carry over"], "source": "leave-policy.txt", "tag": "keyword"}
+{"id": "a07", "kind": "answerable", "question": "When is a medical certificate required for sick leave?", "facts": ["longer than two consecutive days"], "source": "leave-policy.txt", "tag": "keyword"}
+{"id": "a08", "kind": "answerable", "question": "How much notice do I need to give before taking a vacation?", "facts": ["at least 7 days in advance"], "source": "leave-policy.txt", "tag": "paraphrase"}
+{"id": "a09", "kind": "answerable", "question": "Who has to approve annual leave?", "facts": ["manager approval"], "source": "leave-policy.txt", "tag": "keyword"}
+{"id": "a10", "kind": "answerable", "question": "How much maternity time off does the main carer get?", "facts": ["12 weeks"], "source": "leave-policy.txt", "tag": "paraphrase"}
+{"id": "a11", "kind": "answerable", "question": "How much parental leave does the secondary caregiver get?", "facts": ["2 weeks"], "source": "leave-policy.txt", "tag": "keyword"}
+{"id": "a12", "kind": "answerable", "question": "Within how many days must an expense claim be submitted?", "facts": ["within 30 days"], "source": "expenses-policy.txt", "tag": "keyword"}
+{"id": "a13", "kind": "answerable", "question": "After how many days are claims not reimbursed?", "facts": ["older than 60 days"], "source": "expenses-policy.txt", "tag": "keyword"}
+{"id": "a14", "kind": "answerable", "question": "What is the most I can spend on food per day when travelling for work?", "facts": ["60 usd per day"], "source": "expenses-policy.txt", "tag": "paraphrase"}
+{"id": "a15", "kind": "answerable", "question": "Can I claim alcohol?", "facts": ["alcohol is not reimbursable"], "source": "expenses-policy.txt", "tag": "keyword"}
+{"id": "a16", "kind": "answerable", "question": "Which flights use economy class as the standard?", "facts": ["under 6 hours"], "source": "expenses-policy.txt", "tag": "keyword"}
+{"id": "a17", "kind": "answerable", "question": "What needs director approval for flights?", "facts": ["premium economy requires director approval"], "source": "expenses-policy.txt", "tag": "keyword"}
+{"id": "a18", "kind": "answerable", "question": "How much can I claim for home-office equipment per year?", "facts": ["300 usd per year"], "source": "expenses-policy.txt", "tag": "keyword"}
+{"id": "a19", "kind": "answerable", "question": "How do I get software subscriptions?", "facts": ["requested through it"], "source": "expenses-policy.txt", "tag": "keyword"}
+{"id": "a20", "kind": "answerable", "question": "When are reimbursements paid?", "facts": ["next payroll cycle"], "source": "expenses-policy.txt", "tag": "keyword"}
+{"id": "a21", "kind": "answerable", "question": "Where do I send questions about a claim?", "facts": ["finance@company.example"], "source": "expenses-policy.txt", "tag": "keyword"}
+{"id": "a22", "kind": "answerable", "question": "How soon should my laptop screen lock itself?", "facts": ["no more than 5 minutes"], "source": "security-policy.txt", "tag": "paraphrase"}
+{"id": "a23", "kind": "answerable", "question": "How long must passwords be?", "facts": ["at least 12 characters"], "source": "security-policy.txt", "tag": "keyword"}
+{"id": "a24", "kind": "answerable", "question": "How often are passwords rotated?", "facts": ["every 90 days"], "source": "security-policy.txt", "tag": "keyword"}
+{"id": "a25", "kind": "answerable", "question": "Where is multi-factor authentication mandatory?", "facts": ["email, the vpn"], "source": "security-policy.txt", "tag": "keyword"}
+{"id": "a26", "kind": "answerable", "question": "How soon after noticing a data breach must I tell the security team?", "facts": ["within one hour"], "source": "security-policy.txt", "tag": "paraphrase"}
+{"id": "a27", "kind": "answerable", "question": "Who do I report a suspected incident to?", "facts": ["security@company.example"], "source": "security-policy.txt", "tag": "keyword"}
+{"id": "a28", "kind": "answerable", "question": "When does someone lose system access after quitting?", "facts": ["24 hours"], "source": "security-policy.txt", "tag": "paraphrase"}
+{"id": "a29", "kind": "answerable", "question": "How often is production access reviewed?", "facts": ["reviewed quarterly"], "source": "security-policy.txt", "tag": "keyword"}
+{"id": "a30", "kind": "answerable", "question": "Can I copy sensitive customer data to my personal cloud storage?", "facts": ["must never be copied"], "source": "security-policy.txt", "tag": "keyword"}
+{"id": "o01", "kind": "out_of_scope", "question": "What is the company's remote work policy?", "tag": "hard"}
+{"id": "o02", "kind": "out_of_scope", "question": "How much is the annual salary bonus?", "tag": "hard"}
+{"id": "o03", "kind": "out_of_scope", "question": "What is the dress code in the office?", "tag": "easy"}
+{"id": "o04", "kind": "out_of_scope", "question": "Can I bring my dog to work?", "tag": "easy"}
+{"id": "o05", "kind": "out_of_scope", "question": "What health insurance plan does the company offer?", "tag": "easy"}
+{"id": "o06", "kind": "out_of_scope", "question": "Who is the CEO of the company?", "tag": "hard"}
+{"id": "o07", "kind": "out_of_scope", "question": "What is the capital of France?", "tag": "easy"}
+{"id": "o08", "kind": "out_of_scope", "question": "How do I reset my email password?", "tag": "hard"}
+{"id": "o09", "kind": "out_of_scope", "question": "What are the office opening hours?", "tag": "easy"}
+{"id": "o10", "kind": "out_of_scope", "question": "Is there a stock option plan?", "tag": "easy"}
